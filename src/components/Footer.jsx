@@ -74,7 +74,7 @@ export default function Footer() {
 
               <div className="flex items-center space-x-3">
                 <FaPhoneAlt className="text-blue-500" />
-                <p>+91 8423215047</p>
+                <p>+91 9118751639</p>
               </div>
 
               <div className="flex items-center space-x-3">
@@ -144,7 +144,7 @@ export default function Footer() {
 
       {/* WhatsApp Floating Button */}
       <a
-        href="https://wa.me/918423215047"
+        href="https://wa.me/919118751639"
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 left-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-400 hover:scale-110 transition transform duration-300"

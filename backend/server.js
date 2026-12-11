@@ -133,7 +133,7 @@ app.post("/api/contact", async (req, res) => {
             </tr>
           </table>
           <p style="margin-top:25px;color:#333">
-            📞 <strong>+91 84232 15047</strong><br/>
+            📞 <strong>+91 91187 51639</strong><br/>
             📧 <strong>namdevassociateslko@gmail.com</strong>
           </p>
           <br/>
